@@ -1,0 +1,28 @@
+# US English. The default spelling dictionary accepts most British variants as
+# valid English (colour, centred, labelled, grey), so they need a rule of their
+# own. Covers what Google.Spelling covers, and more; switch that one off where
+# this one applies. Reference: https://developers.google.com/style/spelling
+extends: existence
+message: "Use US spelling instead of '%s'."
+link: 'https://developers.google.com/style/spelling'
+ignorecase: true
+level: error
+tokens:
+  - 'colour(?:s|ed|ing|ful)?'
+  - 'centr(?:e|es|ed|ing)'
+  - 'grey(?:s|ed|ing|ish)?'
+  - '(?:behavi|fav|hon|neighb|flav|lab|rum|harb|arm|vap)our(?:s|ed|ing|ite|ites|able)?'
+  - '(?:label|model|travel|signal|cancel|total)l(?:ed|ing)'
+  - 'analys(?:e|ed|ing)'
+  - 'catalogue(?:s|d)?'
+  - 'licence(?:s|d)?'
+  - '(?:defen|offen)ce'
+  - 'programmes?'
+  - 'artefacts?'
+  - 'judgement'
+  - 'fulfil(?:s|ment)?'
+  - 'metres?'
+  - 'aluminium'
+  # -ise forms, from a list of stems rather than every -ise word, so that
+  # advise, exercise, otherwise, promise and the like pass.
+  - '(?:organ|recogn|custom|initial|normal|serial|deserial|optim|priorit|summar|emphas|author|minim|maxim|final|standard|synchron|visual|util|categor|material|sanit|token|local|memo|random|parameter|character|real|special|central|capital|apolog|stabil|monet|digit|neutral|modern|general|penal|global|virtual|personal|regular)is(?:e|ed|es|ing|er|ers|ation|ations|able)'

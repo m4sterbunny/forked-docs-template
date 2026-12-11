@@ -43,4 +43,4 @@ Heading exceptions in [`Tether/Headings.yml`](Tether/Headings.yml) also accept r
 
 ## Language
 
-US English is enforced: the `Google.Spelling` rule ([`Google/Spelling.yml`](Google/Spelling.yml)) flags British spellings such as `colour`, `centre`, and `-ise` endings. Reference: [Google style — spelling](https://developers.google.com/style/spelling).
+US English is enforced: the `Tether.American` rule ([`Tether/American.yml`](Tether/American.yml)), at `error`, flags British spellings such as `colour`, `centred`, `labelled`, `grey`, `behaviour`, and `-ise` endings. The spelling check alone does not: its dictionary accepts most British variants. `Google.Spelling` covers a few of the same words and is switched off in favor of it. Reference: [Google style — spelling](https://developers.google.com/style/spelling).
