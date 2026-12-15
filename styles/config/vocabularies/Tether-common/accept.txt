@@ -40,6 +40,7 @@
 [dD]esynchronization
 [dD]ev
 [dD]evkit(?:'s)?
+[dD]iagnosability
 [dD]ocusaurus
 [dD]oppelganger[s]?
 [eE]ncrypt(?:ing|ed)?
@@ -165,6 +166,7 @@ tekwani
 [tT]rie[s]?
 [tT]ruststore[s]?
 [tT]ruthy
+TSDoc
 [uU][iI]s?(?:'s)?
 [uU]nary
 uncategorized
@@ -174,6 +176,7 @@ uncategorized
 [uU]nichain
 [uU]niswap
 [uU]nlayered
+[uU]nlinks?
 [uU]nmarshal(?:ing|ed)?
 [uU]nmergeable
 [uU]nscoped
